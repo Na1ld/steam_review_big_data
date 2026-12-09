@@ -35,9 +35,9 @@ steam-reviews-big-data/
 │   ├── dataset.csv              # Вихідний файл із Kaggle
 │   └── steam_reviews_clean.parquet
 ├── notebooks/                   # Послідовні Jupyter-ноутбуки аналізу та моделювання
-│   ├── 01_data.ipynb            # Завантаження CSV, очищення, downcasting, збереження у Parquet
-│   ├── 02_analysis.ipynb        # Дослідницький аналіз (EDA) та генерація графіків
-│   └── 03_models.ipynb          # Векторизація тексту, навчання та порівняння моделей
+│   ├── 01_дані.ipynb             # Завантаження CSV, очищення, downcasting, збереження у Parquet
+│   ├── 02_аналіз.ipynb           # Дослідницький аналіз (EDA) та генерація графіків
+│   └── 03_моделі.ipynb           # Векторизація тексту, навчання та порівняння моделей
 ├── report/
 │   └── figures/                 # Збережені графіки для звіту та презентації
 ├── .gitignore
@@ -77,9 +77,9 @@ pip install -r requirements.txt
 
 ### 4. Послідовне виконання ноутбуків
 Запустіть ноутбуки у суворому порядку:
-1. `notebooks/01_data.ipynb` — формує очищений набір `data/steam_reviews_clean.parquet`.
-2. `notebooks/02_analysis.ipynb` — будує статистичні розподіли та зберігає візуалізації у `report/figures/`.
-3. `notebooks/03_models.ipynb` — навчає та оцінює моделі на відкладеній тестовій вибірці (20%).
+1. `notebooks/01_дані.ipynb` — формує очищений набір `data/steam_reviews_clean.parquet`.
+2. `notebooks/02_аналіз.ipynb` — будує статистичні розподіли та зберігає візуалізації у `report/figures/`.
+3. `notebooks/03_моделі.ipynb` — навчає та оцінює моделі на відкладеній тестовій вибірці (20%).
 
 ---
 
